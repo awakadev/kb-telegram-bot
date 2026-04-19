@@ -1,0 +1,5 @@
+experiment	score	max_score	pass_rate	status	description
+0	38	40	95.0%	baseline	Baseline — original SKILL.md, 2 Eval3 failures from tooling/automation area-tag collision
+1	40	40	100.0%	kept	Remove tooling/automation from canonical tag vocab + explicit note to prevent area-tag collision
+2	40	40	100.0%	kept	Clarify Деталі section is required even for short/non-technical content to prevent section collapse
+3	40	40	100.0%	kept	Add Common trap note to project rules: content paths/names don't populate project field

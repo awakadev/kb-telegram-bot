@@ -1,0 +1,102 @@
+{
+  "skill_name": "text-to-note",
+  "status": "complete",
+  "current_experiment": 3,
+  "baseline_score": 95.0,
+  "best_score": 100.0,
+  "experiments": [
+    {
+      "id": 0,
+      "type": "baseline",
+      "score": 38,
+      "max_score": 40,
+      "pass_rate": 95.0,
+      "status": "baseline",
+      "description": "Original SKILL.md — 2 Eval3 failures from tooling/automation area-tag collision",
+      "tc_scores": {
+        "TC-1": [1,1,1,1,1],
+        "TC-2": [1,1,1,1,1],
+        "TC-3": [1,1,0,1,1],
+        "TC-4": [1,1,1,1,1],
+        "TC-5": [1,1,1,1,1],
+        "TC-6": [1,1,0,1,1],
+        "TC-7": [1,1,1,1,1],
+        "TC-8": [1,1,1,1,1]
+      },
+      "failing_evals": [
+        "TC-3 Eval3: area=[automation], tag 'automation' also added (area-tag collision)",
+        "TC-6 Eval3: area=[tooling], tag 'tooling' also added (area-tag collision)"
+      ]
+    },
+    {
+      "id": 1,
+      "type": "mutation",
+      "score": 40,
+      "max_score": 40,
+      "pass_rate": 100.0,
+      "status": "kept",
+      "description": "Remove tooling/automation from canonical tag vocab + explicit note to prevent area-tag collision",
+      "change": "Removed 'tooling' and 'automation' from canonical tag vocabulary in Tooling/Frameworks section; added explicit note 'do NOT use them as tags'",
+      "tc_scores": {
+        "TC-1": [1,1,1,1,1],
+        "TC-2": [1,1,1,1,1],
+        "TC-3": [1,1,1,1,1],
+        "TC-4": [1,1,1,1,1],
+        "TC-5": [1,1,1,1,1],
+        "TC-6": [1,1,1,1,1],
+        "TC-7": [1,1,1,1,1],
+        "TC-8": [1,1,1,1,1]
+      },
+      "failing_evals": []
+    },
+    {
+      "id": 2,
+      "type": "mutation",
+      "score": 40,
+      "max_score": 40,
+      "pass_rate": 100.0,
+      "status": "kept",
+      "description": "Clarify Деталі section is required even for short/non-technical content to prevent section collapse",
+      "change": "Added 'Required even for short/non-technical input — distribute content across all three sections; do not collapse everything into Суть' to Деталі style rule",
+      "tc_scores": {
+        "TC-1": [1,1,1,1,1],
+        "TC-2": [1,1,1,1,1],
+        "TC-3": [1,1,1,1,1],
+        "TC-4": [1,1,1,1,1],
+        "TC-5": [1,1,1,1,1],
+        "TC-6": [1,1,1,1,1],
+        "TC-7": [1,1,1,1,1],
+        "TC-8": [1,1,1,1,1]
+      },
+      "failing_evals": []
+    },
+    {
+      "id": 3,
+      "type": "mutation",
+      "score": 40,
+      "max_score": 40,
+      "pass_rate": 100.0,
+      "status": "kept",
+      "description": "Add Common trap note to project rules: content paths/names don't populate project field",
+      "change": "Added 'Common trap' paragraph after project assignment mechanisms: explicitly states that directory paths, repo names, bot names found in content text are NOT valid sources for project field",
+      "tc_scores": {
+        "TC-1": [1,1,1,1,1],
+        "TC-2": [1,1,1,1,1],
+        "TC-3": [1,1,1,1,1],
+        "TC-4": [1,1,1,1,1],
+        "TC-5": [1,1,1,1,1],
+        "TC-6": [1,1,1,1,1],
+        "TC-7": [1,1,1,1,1],
+        "TC-8": [1,1,1,1,1]
+      },
+      "failing_evals": []
+    }
+  ],
+  "eval_breakdown": [
+    {"name": "Correct type", "pass_count": 32, "total": 32},
+    {"name": "No hallucinated metadata", "pass_count": 32, "total": 32},
+    {"name": "Area/tag separation", "pass_count": 30, "total": 32},
+    {"name": "Tag count and canonicality", "pass_count": 32, "total": 32},
+    {"name": "Body structure complete", "pass_count": 32, "total": 32}
+  ]
+}
